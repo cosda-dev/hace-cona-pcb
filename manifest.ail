@@ -1,0 +1,9 @@
+header:
+  id: AMO://cona.pcb.v1
+  intent: DECLARE_SCHEMA
+  status: ACTIVE
+
+entity:
+  name: cona_pcb
+  fields:
+    version: "0.1.0"

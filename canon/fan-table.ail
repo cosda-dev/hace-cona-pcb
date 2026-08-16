@@ -1,0 +1,11 @@
+header:
+  id: CANON://cona.pcb.fan_table.v1
+  intent: EXECUTE_LOGIC
+
+fan:
+  - id: core.echo
+    wit: cona/core/echo
+    caem: default
+  - id: core.upper
+    wit: cona/core/upper
+    caem: default

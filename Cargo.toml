@@ -1,0 +1,16 @@
+[package]
+name = "hace-cona-pcb"
+version = "0.1.0"
+edition = "2021"
+description = "CONA PCB static dispatch backbone"
+license = "Proprietary"
+
+[lib]
+path = "lib.rs"
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
+blake3 = "=1.5.1"

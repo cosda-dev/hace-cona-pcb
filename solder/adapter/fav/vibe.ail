@@ -1,0 +1,6 @@
+header:
+  id: FAV://cona.pcb.v1
+  intent: RENDER_EXPERIENCE
+
+intent_vibe: "static_dispatch_backbone"
+tags: [pcb, rac, backbone]

@@ -1,0 +1,4 @@
+asi:
+  select_runtime:
+    - condition: wasm
+      use: cona_engine
